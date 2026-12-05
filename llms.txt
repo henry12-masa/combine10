@@ -1,0 +1,57 @@
+# 資格クイズ一覧
+
+> 「資格クイズ一覧」は、全8100問を収録したブラウザで遊べる無料のクイズサイトです。会員登録やアプリのインストールは不要で、スマートフォン・パソコンのどちらからでもすぐに挑戦できます。資格クイズを1つのCloudflare Pagesプロジェクトで管理するトップページ。ISTQB、Lean Six Sigma、マーケティング、医療福祉、Linux、Tableau・IBMデータ分析、Microsoft管理者・Power Platform、Salesforce資格、SAP資格、Scrum・Agile資格に対応。ナポブログが運営しています。
+
+- 収録問題数: 8100問
+- 形式: 選択式クイズ（ブラウザで動作・無料・登録不要）
+
+## ページ
+
+- [資格クイズ一覧｜napoblog](index.html): 資格クイズを1つのCloudflare Pagesプロジェクトで管理するトップページ。ISTQB、Lean Six Sigma、マーケティング、医療福祉、Linux、Tableau・IBMデータ分析、Microsoft管理者・Power Platform、Salesforce資格、SAP資格、Scrum・Agile資格に対応。
+- [Scrum・Agile資格クイズ](agile/index.html): SMC、PSM I、PSM II、CSPO、SAFe Agilistの対策クイズ。各カテゴリ180問から50問ランダム出題。
+- [Tableau・IBMデータ分析資格クイズ](analytics/index.html): Tableau Certified Data Analyst、Tableau Certified Consultant、IBM Data Analyst、IBM Data Scienceの対策クイズ。各カテゴリ180問から50問ランダム出題。
+- [Lean Six Sigma資格クイズ](lean/index.html): Lean Six Sigma Yellow Belt、Green Belt、Black Beltの対策クイズ。総数180問から50問ランダム出題。問題文重複なし。
+- [Oracle Linux・SUSE資格クイズ](linux/index.html): Oracle Linux Certified Professional、SUSE Certified Administrator、SUSE Certified Engineerの対策クイズ。各カテゴリ180問から50問ランダム出題。
+- [マーケティング・ビジネス資格クイズ](marketing/index.html): Google広告認定資格、GAIQ、Web解析士、上級Web解析士、マーケティング・ビジネス実務検定、販売士、ビジネスキャリア検定の対策クイズ。各カテゴリ180問から50問ランダム出題。
+- [保育・医療福祉資格クイズ](medical/index.html): 保育士、調剤薬局事務、医療事務、歯科助手認定、福祉用具専門相談員の対策クイズ。各カテゴリ180問から50問ランダム出題。
+- [Microsoft管理者・Power Platform資格クイズ](microsoft/index.html): Microsoft Teams Voice Engineer、Endpoint Administrator、Information Protection Administrator、Messaging Administrator、Power Platform Functional Consultant、Power Platform Developerの対策クイズ。各カテゴリ180問から50問ランダム出題。
+- [Salesforce資格クイズ](salesforce/index.html): Salesforce Associate、Administrator、Advanced Administrator、Platform App Builder、Platform Developer I、AI Associate、Data Cloud Consultantの対策クイズ。各カテゴリ180問から50問ランダム出題。
+- [SAP資格クイズ](sap/index.html): SAP S/4HANA、SAP Technology Associate、SAP Development Associate、SAP Integration Associateの対策クイズ。各カテゴリから50問ランダム出題。
+- [ISTQB・Agile Tester資格クイズ](testing/index.html): ISTQB Foundation Level、ISTQB Advanced Test Analyst、Certified Agile Testerの対策クイズ。各カテゴリ180問から50問ランダム出題。
+
+## 例題
+
+- Q. Certified Scrum Product Owner（CSPO）で「価値最大化」の目的として最も適切なものはどれですか。（第1問）
+  - 選択肢: スプリント中は変更や学習を一切認めないこと / プロダクトの価値を最大化する判断につなげること / ドキュメント作成だけを目的にすること / 管理者が全タスクを割り当てること
+  - 正解: プロダクトの価値を最大化する判断につなげること（価値最大化は、スクラム/アジャイルで透明性・価値・改善を高めるために確認されます。）
+- Q. Professional Scrum Master I（PSM I）の文脈で「スクラムイベント」が重要になる理由はどれですか。（第173問）
+  - 選択肢: 管理者が全タスクを割り当てること / スプリント中は変更や学習を一切認めないこと / ドキュメント作成だけを目的にすること / 価値提供と継続的改善の判断材料になるため
+  - 正解: 価値提供と継続的改善の判断材料になるため（スクラムイベントは、スクラム/アジャイルで透明性・価値・改善を高めるために確認されます。）
+- Q. SAFe Agilistにおいて「Continuous Delivery Pipeline」の説明として正しいものはどれですか。（第165問）
+  - 選択肢: 管理者が全タスクを割り当てること / スプリント中は変更や学習を一切認めないこと / 経験主義に基づき、透明性・検査・適応を支える要素である / ドキュメント作成だけを目的にすること
+  - 正解: 経験主義に基づき、透明性・検査・適応を支える要素である（Continuous Delivery Pipelineは、スクラム/アジャイルで透明性・価値・改善を高めるために確認されます。）
+- Q. 【IBM Data Analyst Professional Certificate】第157問：IBM Data Analyst Professional Certificateの試験対策でCognosダッシュボードに関する正しい説明はどれですか？
+  - 選択肢: Cognosダッシュボードを使ってデータの意味を正しく判断する / 元データを確認せずに結論を固定する / すべての値を手作業で書き換える / 外れ値や欠損値を常に無条件で削除する
+  - 正解: Cognosダッシュボードを使ってデータの意味を正しく判断する（Cognosダッシュボードは、目的・粒度・品質・共有範囲を確認して使うことが重要です。）
+- Q. 【Tableau Certified Consultant】第149問：Tableau Certified Consultantの実務でデータソース設計を扱うとき、最初に確認すべきことはどれですか？
+  - 選択肢: データソース設計を使ってデータの意味を正しく判断する / サンプル数や条件を無視して一般化する / 見た目だけを優先して根拠を確認しない / 元データを確認せずに結論を固定する
+  - 正解: データソース設計を使ってデータの意味を正しく判断する（データソース設計は、目的・粒度・品質・共有範囲を確認して使うことが重要です。）
+
+## よくある質問
+
+- 「資格クイズ一覧」は無料で使えますか？
+  - はい。すべての問題を無料で解けます。会員登録やアプリのインストールも必要ありません。
+- 問題は何問ありますか？
+  - 全8100問を収録しています（47つの問題セット）。
+- スマートフォンでも解けますか？
+  - はい。スマートフォン・タブレット・パソコンのブラウザに対応しています。
+- 運営者は誰ですか？
+  - ナポブログ（https://napoblog.com/）が運営しています。
+
+## 運営
+
+- [ナポブログ](https://napoblog.com/)
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
